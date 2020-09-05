@@ -2,21 +2,16 @@ If you are using Twitter's Android app, you need to install an APK file.
 
 The initial version can be found [here](https://github.com/alxgrk/twitter-tracking/releases/tag/1.0.0).
 
-By clicking on the file, download it. If you are already on an Android phone, fine - otherwise, copy the file to your phone.
+By clicking on the file, you download it. If you are already on an Android phone, fine - otherwise, copy the file to your phone.
 
 Once done, open the file, which will trigger the installation process. 
 
 After successful installation, the app should open up and you will be redirected to Android's Accessibility Services settings. There you must enable the app to use Android Accessibility Services.
 
-![Enabled AAS](https://github.com/alxgrk/twitter-tracking/blob/master/docs/images/android_enabled-aas.png)
+![Enable AAS](https://github.com/alxgrk/twitter-tracking/blob/master/docs/images/android_enable-aas.png)
 
-The warning
+The permission requested include capturing screen and interaction information plus also the ability to perform actions on the user's behalf. The latter is necessary to open the navigation drawer on Twitter app's first start after installing Twitter-Tracking, which is needed to retrieve the username. Don't worry: no other actions will be performed, no other data than click and scroll information will be tracked and your username will be pseudonymized so no inference of your personal data will be possible.
 
-Agree by clicking `Continue to installation` and you will be asked, if Twitter-Tracking extension should be added and allowed to access data from `twitter.com` and some `*.execute-api.eu-central-1.amazonaws.com` website. 
+![Requested Permissions AAS](https://github.com/alxgrk/twitter-tracking/blob/master/docs/images/android_aas-permissions.png)
 
-![Add Extension](https://github.com/alxgrk/twitter-tracking/blob/master/docs/images/firefox_add.png)
-
-Agree by clicking `Add` and the extension will be installed.
-
-### Updates
-Updates to the extension should happen automatically by default. If you changed settings concerning automatic extension updates, please enable updates for Twitter-Tracking extension.
+Last but not least, you will be able to see your collected data in the Twitter-Tracking app. Make some interactions with Twitter and on Twitter-Tracking apps next launch, you will be presented a list of events.
