@@ -14,6 +14,6 @@ The permission requested include capturing screen and interaction information pl
 
 ![Requested Permissions AAS](https://github.com/alxgrk/twitter-tracking/blob/master/docs/images/android_aas-permissions.png)
 
-Last but not least, you will be able to see your collected data in the Twitter-Tracking app. Make some interactions with Twitter and on Twitter-Tracking apps next launch, you will be presented a list of events.
+Last but not least, you will be able to see the data collected during your current session in the Twitter-Tracking app. Make some interactions with Twitter and on Twitter-Tracking app's next launch, you will be presented a list of events.
 
 ![Events list](https://github.com/alxgrk/twitter-tracking/blob/master/docs/images/android_events.png)
