@@ -12,5 +12,9 @@ Agree by clicking `Continue to installation` and you will be asked, if Twitter-T
 
 Agree by clicking `Add` and the extension will be installed.
 
+To view the data collected during the current session, you can click on the small icon in the top right.
+
+![Session history](https://github.com/alxgrk/twitter-tracking/blob/master/docs/images/firefox_history.png)
+
 ### Updates
 Updates to the extension should happen automatically by default. If you changed settings concerning automatic extension updates, please enable updates for Twitter-Tracking extension.
