@@ -1,6 +1,6 @@
 If you are using Twitter's Android app, you need to install an APK file.
 
-The initial version can be found [here](https://github.com/alxgrk/twitter-tracking/releases/tag/1.0.0).
+The latest version can be found [here](https://github.com/alxgrk/twitter-tracking/releases/).
 
 By clicking on the file, you download it. If you are already on an Android phone, fine - otherwise, copy the file to your phone.
 
