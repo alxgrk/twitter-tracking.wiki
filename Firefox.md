@@ -1,6 +1,6 @@
 If you are using Firefox to browse Twitter, you need to install an XPI file.
 
-The initial version can be found [here](https://github.com/alxgrk/twitter-tracking/releases/tag/1.0.0).
+The latest version can be found [here](https://github.com/alxgrk/twitter-tracking/releases/).
 
 By clicking on the file, Firefox asks you, if you want to install an extension from `github.com`. 
 
