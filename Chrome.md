@@ -1,6 +1,6 @@
 If you are using Chrome to browse Twitter, you need to install an CRX file.
 
-The initial version can be found [here](https://github.com/alxgrk/twitter-tracking/releases/tag/1.0.0).
+The latest version can be found [here](https://github.com/alxgrk/twitter-tracking/releases/).
 
 By clicking on the file, you can download it. After download has completed, visit [chrome://extensions](chrome://extensions).
 
