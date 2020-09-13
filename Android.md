@@ -17,3 +17,11 @@ The permission requested include capturing screen and interaction information pl
 Last but not least, you will be able to see the data collected during your current session in the Twitter-Tracking app. Make some interactions with Twitter and on Twitter-Tracking app's next launch, you will be presented a list of events.
 
 ![Events list](https://github.com/alxgrk/twitter-tracking/blob/master/docs/images/android_events.png)
+
+## Troubleshooting
+
+Here are some problems encountered when trying to install:
+ - make sure you have enough free storage left - there will be no error message explaining what went wrong
+ - Google keeps warning you very often about installing apps from untrusted sources. While this is generally a good advice, in this case please ignore the warnings
+   - on some devices you have to enable specific apps like your file explorer or your browser to install APKs
+   - on some devices you get another warning, which has to be acknowledged by clicking "Install anyway"
